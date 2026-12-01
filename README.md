@@ -28,7 +28,7 @@ using rule-based programming.
 2. Open the project folder.
 3. Run the following command:
 
-python Virtual AI Assistance.py
+python main.py
 
 ## Project Type
 Beginner Track - AI Internship Project
